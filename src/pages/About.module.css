@@ -1,0 +1,212 @@
+/* Intro */
+.introSection { background: var(--clr-white); }
+.introGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3.5rem;
+  align-items: start;
+}
+.introFeats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.introFeat {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: var(--clr-offwhite);
+  border-radius: var(--r-sm);
+  padding: 0.8rem 1rem;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--clr-navy);
+  border: 1px solid rgba(11,37,69,0.06);
+}
+.introFeat span:first-child { font-size: 1.2rem; }
+
+/* Owner */
+.ownerSection { background: var(--clr-offwhite); }
+.ownerGrid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+.ownerVisual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+.ownerAvatar {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--clr-blue), var(--clr-teal));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 5rem;
+  box-shadow: var(--shadow-lg);
+}
+.ownerBio {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.ownerBio strong { font-size: 1.05rem; color: var(--clr-navy); font-weight: 700; }
+.ownerBio span   { font-size: 0.82rem; color: var(--clr-muted); }
+.ownerBadge {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--clr-mint);
+  color: var(--clr-teal);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.ownerQuote {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--clr-navy);
+  line-height: 1.65;
+  border-left: 4px solid var(--clr-teal);
+  padding-left: 1.25rem;
+  margin: 1rem 0 1.5rem;
+  font-style: italic;
+}
+
+/* Culture strip */
+.cultureStrip {
+  background: linear-gradient(135deg, var(--clr-navy), var(--clr-blue));
+  padding-block: 3rem;
+}
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1.5rem;
+  text-align: center;
+}
+.statBlock strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+}
+.statBlock span {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.65);
+  display: block;
+  margin-top: 4px;
+}
+
+/* Certifications */
+.certSection { background: var(--clr-white); }
+.certGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.certCard { padding: 1.75rem; }
+.certHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.certIcon { font-size: 2rem; }
+.certTitle {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--clr-navy);
+  margin-bottom: 0.35rem;
+}
+.certAuth { font-size: 0.82rem; color: var(--clr-muted); margin-bottom: 1.1rem; }
+.certMeta {
+  background: var(--clr-offwhite);
+  border-radius: var(--r-sm);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+}
+.certRow { display: grid; grid-template-columns: 100px 1fr; gap: 0.5rem; align-items: start; }
+.certKey { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--clr-muted); padding-top: 2px; }
+.certVal { font-size: 0.83rem; color: var(--clr-text); }
+.certStamp {
+  background: var(--clr-mint);
+  color: var(--clr-teal);
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: var(--r-sm);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+/* MVV */
+.mvvSection { background: var(--clr-offwhite); }
+.mvvGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.mvvCard {
+  background: #fff;
+  border-radius: var(--r-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(11,37,69,0.07);
+}
+.mvvCard h3 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--clr-navy);
+  margin: 1rem 0 0.75rem;
+}
+.mvvCard p {
+  font-size: 0.9rem;
+  color: var(--clr-slate);
+  line-height: 1.75;
+}
+.mvvIcon {
+  width: 56px; height: 56px;
+  border-radius: var(--r-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+.iconBlue { background: var(--clr-ice); }
+.iconTeal { background: var(--clr-mint); }
+.iconNavy { background: #E8EDF5; }
+.valueList { display: flex; flex-direction: column; gap: 0.5rem; }
+.valueList li {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.87rem;
+  color: var(--clr-slate);
+  align-items: flex-start;
+}
+.valueList li span { color: var(--clr-teal); font-weight: 700; flex-shrink: 0; }
+
+/* Responsive */
+@media (max-width: 960px) {
+  .introGrid     { grid-template-columns: 1fr; }
+  .introFeats    { grid-template-columns: 1fr; }
+  .ownerGrid     { grid-template-columns: 1fr; }
+  .ownerVisual   { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+  .certGrid      { grid-template-columns: 1fr; }
+  .mvvGrid       { grid-template-columns: 1fr; }
+  .statsGrid     { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 480px) {
+  .statsGrid     { grid-template-columns: repeat(2, 1fr); }
+}

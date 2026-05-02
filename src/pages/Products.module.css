@@ -1,0 +1,95 @@
+.productsPage { background: var(--clr-offwhite); min-height: 60vh; }
+
+.disclaimer {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  background: #FFF8E7;
+  border: 1px solid #FDE68A;
+  border-radius: var(--r-md);
+  padding: 1rem 1.25rem;
+  margin-bottom: 2rem;
+  font-size: 0.88rem;
+  color: #78350F;
+  line-height: 1.6;
+}
+.disclaimer span { font-size: 1.1rem; flex-shrink: 0; }
+
+.filterBar {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.catFilters { display: flex; gap: 0.5rem; flex-wrap: wrap; flex: 1; }
+
+.catBtn {
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--clr-slate);
+  background: #fff;
+  border: 1.5px solid rgba(11,37,69,0.12);
+  transition: all 0.2s;
+}
+.catBtn:hover    { border-color: var(--clr-blue); color: var(--clr-blue); }
+.catActive {
+  background: var(--clr-blue);
+  border-color: var(--clr-blue);
+  color: #fff;
+}
+
+.search {
+  padding: 0.55rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid rgba(11,37,69,0.12);
+  font-size: 0.88rem;
+  width: 220px;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.search:focus { border-color: var(--clr-blue); }
+
+.resultCount {
+  font-size: 0.85rem;
+  color: var(--clr-muted);
+  margin-bottom: 1.5rem;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.noResults {
+  text-align: center;
+  padding: 4rem 0;
+  color: var(--clr-muted);
+}
+.noResults span { font-size: 3rem; display: block; margin-bottom: 1rem; }
+
+.bottomNote {
+  margin-top: 4rem;
+  text-align: center;
+  background: linear-gradient(135deg, var(--clr-navy), var(--clr-blue));
+  border-radius: var(--r-lg);
+  padding: 3rem;
+  color: #fff;
+}
+.bottomNote h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  margin-bottom: 0.5rem;
+}
+.bottomNote p { color: rgba(255,255,255,0.75); }
+
+@media (max-width: 960px) { .productsGrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 580px) {
+  .productsGrid { grid-template-columns: 1fr; }
+  .search { width: 100%; }
+}

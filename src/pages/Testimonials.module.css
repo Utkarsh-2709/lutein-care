@@ -1,0 +1,92 @@
+.statsBand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  background: var(--clr-navy);
+  border-radius: var(--r-lg);
+  padding: 2rem 3rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+.statsItem { text-align: center; color: #fff; }
+.statsItem strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+.statsItem span  { font-size: 0.82rem; color: rgba(255,255,255,0.6); }
+.bigStar         { color: var(--clr-gold) !important; }
+.statsDivider {
+  width: 1px;
+  height: 50px;
+  background: rgba(255,255,255,0.15);
+}
+
+.reviewsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+/* Form */
+.formSection {
+  background: var(--clr-offwhite);
+  border-radius: var(--r-lg);
+  padding: 2.5rem;
+  border: 1px solid rgba(11,37,69,0.07);
+  max-width: 760px;
+  margin: 0 auto;
+}
+.form { display: flex; flex-direction: column; gap: 1.25rem; }
+.formTitle {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--clr-navy);
+  font-weight: 700;
+}
+.formSub { color: var(--clr-muted); font-size: 0.9rem; margin-top: -0.75rem; }
+.formGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+/* Star Input */
+.starInput {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.2rem;
+}
+.starBtn {
+  font-size: 2rem;
+  color: #D1D5DB;
+  transition: color 0.15s, transform 0.15s;
+  padding: 0;
+  line-height: 1;
+}
+.starBtn:hover, .starFilled { color: var(--clr-gold); }
+.starBtn:hover { transform: scale(1.15); }
+.starLabel { font-size: 0.82rem; color: var(--clr-muted); margin-left: 0.5rem; }
+
+.successMsg {
+  background: var(--clr-mint);
+  color: var(--clr-teal);
+  padding: 0.85rem 1.25rem;
+  border-radius: var(--r-sm);
+  font-size: 0.9rem;
+  font-weight: 500;
+  animation: fadeIn 0.4s ease;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+@media (max-width: 960px) {
+  .reviewsGrid { grid-template-columns: 1fr 1fr; }
+  .formGrid    { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .reviewsGrid { grid-template-columns: 1fr; }
+  .statsBand   { gap: 1.5rem; padding: 1.5rem; }
+  .statsDivider { display: none; }
+}

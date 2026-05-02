@@ -1,0 +1,110 @@
+.contactLayout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 3.5rem;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+/* Info panel */
+.infoPanel {}
+.infoTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  color: var(--clr-navy);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.infoSub {
+  font-size: 0.92rem;
+  color: var(--clr-slate);
+  line-height: 1.75;
+  margin-top: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.detailsList { display: flex; flex-direction: column; gap: 1.1rem; margin-bottom: 2rem; }
+.detailItem {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+.detailIcon {
+  width: 42px; height: 42px;
+  border-radius: var(--r-sm);
+  background: var(--clr-ice);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+.detailLabel {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--clr-muted);
+  margin-bottom: 2px;
+}
+.detailValue {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--clr-text);
+  line-height: 1.5;
+}
+
+.enquiryTypes { margin-top: 1.5rem; }
+.enquiryTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--clr-muted);
+  margin-bottom: 0.75rem;
+}
+
+/* Form panel */
+.formPanel {
+  background: var(--clr-offwhite);
+  border-radius: var(--r-lg);
+  padding: 2.5rem;
+  border: 1px solid rgba(11,37,69,0.07);
+}
+.formPanelTitle {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--clr-navy);
+  margin-bottom: 1.5rem;
+}
+.form { display: flex; flex-direction: column; gap: 1.25rem; }
+.formGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+/* Success box */
+.successBox {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: var(--clr-mint);
+  border-radius: var(--r-lg);
+}
+.successIcon { font-size: 3rem; display: block; margin-bottom: 1rem; }
+.successBox h3 { font-family: var(--font-display); font-size: 1.5rem; color: var(--clr-teal); margin-bottom: 0.5rem; }
+.successBox p  { color: var(--clr-slate); margin-bottom: 1.5rem; }
+
+/* Map */
+.mapSection { margin-top: 2rem; }
+.mapTitle { font-family: var(--font-display); font-size: 1.4rem; color: var(--clr-navy); font-weight: 700; margin-bottom: 0.4rem; }
+.mapSub   { font-size: 0.9rem; color: var(--clr-muted); margin-bottom: 1.25rem; }
+.mapWrapper {
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(11,37,69,0.08);
+}
+
+@media (max-width: 900px) {
+  .contactLayout { grid-template-columns: 1fr; }
+  .formGrid { grid-template-columns: 1fr; }
+}
