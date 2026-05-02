@@ -14,7 +14,7 @@ function OwnerMessage() {
               <span>👨‍⚕️</span>
             </div>
             <div className={styles.ownerBio}>
-              <strong>Mr. K. Suresh Kumar</strong>
+              <strong>Mr. Anshuman Sharma</strong>
               <span>Founder & Managing Director</span>
               <span>B.Pharm, MBA (Healthcare)</span>
             </div>

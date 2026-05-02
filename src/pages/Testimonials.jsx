@@ -65,53 +65,53 @@ function ReviewForm({ onSubmit }) {
     setTimeout(() => setSuccess(false), 4000)
   }
 
-  return (
-    <form onSubmit={handleSubmit} noValidate className={styles.form}>
-      <h3 className={styles.formTitle}>Share Your Experience</h3>
-      <p className={styles.formSub}>Your feedback helps others make informed healthcare decisions.</p>
+  // return (
+  //   <form onSubmit={handleSubmit} noValidate className={styles.form}>
+  //     <h3 className={styles.formTitle}>Share Your Experience</h3>
+  //     <p className={styles.formSub}>Your feedback helps others make informed healthcare decisions.</p>
 
-      <div className={styles.formGrid}>
-        <div className="form-group">
-          <label htmlFor="name">Full Name *</label>
-          <input id="name" name="name" value={form.name} onChange={handleChange} placeholder="e.g. Priya Sharma" />
-          {errors.name && <span className="error-msg">{errors.name}</span>}
-        </div>
-        <div className="form-group">
-          <label htmlFor="role">Designation / Location</label>
-          <input id="role" name="role" value={form.role} onChange={handleChange} placeholder="e.g. Cardiologist, Chennai" />
-        </div>
-      </div>
+  //     <div className={styles.formGrid}>
+  //       <div className="form-group">
+  //         <label htmlFor="name">Full Name *</label>
+  //         <input id="name" name="name" value={form.name} onChange={handleChange} placeholder="e.g. Priya Sharma" />
+  //         {errors.name && <span className="error-msg">{errors.name}</span>}
+  //       </div>
+  //       <div className="form-group">
+  //         <label htmlFor="role">Designation / Location</label>
+  //         <input id="role" name="role" value={form.role} onChange={handleChange} placeholder="e.g. Cardiologist, Chennai" />
+  //       </div>
+  //     </div>
 
-      <div className="form-group">
-        <label>Your Rating *</label>
-        <StarInput value={form.rating} onChange={r => { setForm(f => ({ ...f, rating: r })); setErrors(e => ({ ...e, rating: '' })) }} />
-        {errors.rating && <span className="error-msg">{errors.rating}</span>}
-      </div>
+  //     <div className="form-group">
+  //       <label>Your Rating *</label>
+  //       <StarInput value={form.rating} onChange={r => { setForm(f => ({ ...f, rating: r })); setErrors(e => ({ ...e, rating: '' })) }} />
+  //       {errors.rating && <span className="error-msg">{errors.rating}</span>}
+  //     </div>
 
-      <div className="form-group">
-        <label htmlFor="review">Your Review *</label>
-        <textarea
-          id="review"
-          name="review"
-          rows={4}
-          value={form.review}
-          onChange={handleChange}
-          placeholder="Tell us about your experience with our products or services…"
-        />
-        {errors.review && <span className="error-msg">{errors.review}</span>}
-      </div>
+  //     <div className="form-group">
+  //       <label htmlFor="review">Your Review *</label>
+  //       <textarea
+  //         id="review"
+  //         name="review"
+  //         rows={4}
+  //         value={form.review}
+  //         onChange={handleChange}
+  //         placeholder="Tell us about your experience with our products or services…"
+  //       />
+  //       {errors.review && <span className="error-msg">{errors.review}</span>}
+  //     </div>
 
-      {success && (
-        <div className={styles.successMsg}>
-          ✅ Thank you! Your review has been added successfully.
-        </div>
-      )}
+  //     {success && (
+  //       <div className={styles.successMsg}>
+  //         ✅ Thank you! Your review has been added successfully.
+  //       </div>
+  //     )}
 
-      <button type="submit" className="btn btn-primary" style={{ alignSelf: 'flex-start' }}>
-        Submit Review
-      </button>
-    </form>
-  )
+  //     <button type="submit" className="btn btn-primary" style={{ alignSelf: 'flex-start' }}>
+  //       Submit Review
+  //     </button>
+  //   </form>
+  // )
 }
 
 /* ---- Page ---- */
