@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+# Essential for React Router (Single Page App routing)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
